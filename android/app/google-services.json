@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "728382656354",
+    "project_id": "fee-management-app-c5db9",
+    "storage_bucket": "fee-management-app-c5db9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728382656354:android:f9365c61fd5a05dfdba63b",
+        "android_client_info": {
+          "package_name": "com.example.scheduler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEQb6uMIHXwDd50Y62cpfMHBB90WMth3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
